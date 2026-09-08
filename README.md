@@ -1,6 +1,6 @@
 ## Welcome to Sunwoo's GitHub
 
-### Hello, I’m a college student in the Department of Computer Engineering.
+### student in the Department of Computer Engineering.
 
 
 <!--
