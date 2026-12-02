@@ -5,6 +5,7 @@
 ### Projects
 
 - [CUDDY · 맞춤형 K-뷰티 AI 에이전트](projects/cuddy/README.md) — 2026 인공지능 루키 대회 국내 AI 트랙 팀 프로젝트
+- [PLOMI · 차량용 AI 일정·이동 어시스턴트](projects/plomi/README.md) — 현대자동차그룹 차량용 앱 개발 공모전 팀 프로젝트
 
 <!--
 **moonsun01/moonsun01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
