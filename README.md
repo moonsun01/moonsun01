@@ -2,6 +2,9 @@
 
 ### student in the Department of Computer Engineering.
 
+### Projects
+
+- [CUDDY · 맞춤형 K-뷰티 AI 에이전트](projects/cuddy/README.md) — 2026 인공지능 루키 대회 국내 AI 트랙 팀 프로젝트
 
 <!--
 **moonsun01/moonsun01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
